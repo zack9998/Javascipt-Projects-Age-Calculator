@@ -132,3 +132,11 @@ const buttonHandler = () => {
 };
 
 calculateButton.addEventListener("click", buttonHandler);
+
+inputs.forEach((input) => {
+  input.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") {
+      buttonHandler();
+    }
+  });
+});
